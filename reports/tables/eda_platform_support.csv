@@ -1,0 +1,13 @@
+split,group,value,observation_count,hit_count,hit_rate,wilson_95_lower,wilson_95_upper
+train,Linux,Not supported,51179,5219,0.101975,0.099383,0.104627
+train,Linux,Supported,9251,1692,0.182899,0.175154,0.190908
+train,Mac,Not supported,47107,4440,0.094254,0.091648,0.096925
+train,Mac,Supported,13323,2471,0.185469,0.17896,0.192159
+train,Windows,Not supported,29,1,0.034483,0.006113,0.171755
+train,Windows,Supported,60401,6910,0.114402,0.111888,0.116965
+validation,Linux,Not supported,11692,561,0.047982,0.044254,0.052006
+validation,Linux,Supported,1594,66,0.041405,0.032677,0.052338
+validation,Mac,Not supported,11193,510,0.045564,0.041854,0.049586
+validation,Mac,Supported,2093,117,0.055901,0.046848,0.066581
+validation,Windows,Not supported,1,0,0.0,0.0,0.793451
+validation,Windows,Supported,13285,627,0.047196,0.043719,0.050935

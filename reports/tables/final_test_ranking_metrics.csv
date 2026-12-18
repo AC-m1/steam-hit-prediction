@@ -1,0 +1,10 @@
+family,ranking_fraction,selected_count,expected_selected_hits,precision_at_fraction,recall_at_fraction,lift_at_fraction,tie_handling
+dummy,0.05,903,31.42784305,0.03480381,0.05004434,1.0,Fractional expected allocation at probability cutoff
+dummy,0.1,1805,62.82088229,0.03480381,0.10003325,1.0,Fractional expected allocation at probability cutoff
+dummy,0.2,3609,125.60696076,0.03480381,0.20001108,1.0,Fractional expected allocation at probability cutoff
+logistic,0.05,903,253.0,0.28017719,0.40286624,8.05018657,Fractional expected allocation at probability cutoff
+logistic,0.1,1805,331.0,0.1833795,0.52707006,5.2689486,Fractional expected allocation at probability cutoff
+logistic,0.2,3609,405.0,0.11221945,0.64490446,3.2243436,Fractional expected allocation at probability cutoff
+hist_gradient_boosting,0.05,903,289.0,0.3200443,0.46019108,9.19566766,Fractional expected allocation at probability cutoff
+hist_gradient_boosting,0.1,1805,364.0,0.20166205,0.57961783,5.79425164,Fractional expected allocation at probability cutoff
+hist_gradient_boosting,0.2,3609,458.0,0.12690496,0.72929936,3.64629474,Fractional expected allocation at probability cutoff

@@ -1,0 +1,296 @@
+feature,coefficient,odds_ratio_per_transformed_unit,direction,interpretation
+numeric__windows,2.56125874,12.95211034,positive,Predictive association conditional on other transformed features; not causal
+numeric__developer_present,2.28850281,9.86016404,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Back To Basics Gaming,1.22773646,3.41349419,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Steam Trading Cards,1.14164905,3.13192882,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Free To Play,1.09401411,2.98623714,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Remote Play on Tablet,1.01817372,2.76813475,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_infrequent_sklearn,0.9389906,2.55739868,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Artifex Mundi,-0.85694294,0.4244577,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Devolver Digital,0.85067419,2.34122476,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_SEGA,0.81693305,2.26354699,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=PvP,-0.72247957,0.48554681,negative,Predictive association conditional on other transformed features; not causal
+numeric__about_char_count,0.67138389,1.95694365,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Bulgarian,-0.67034606,0.51153153,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Keyboard Only Option,-0.64197315,0.52625302,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Steam Workshop,0.63514984,1.88730491,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=VR Support,0.62671236,1.8714478,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Shared/Split Screen Co-op,-0.61224437,0.54213275,negative,Predictive association conditional on other transformed features; not causal
+numeric__about_word_count,-0.60249563,0.54744371,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_SA Industry,0.57870291,1.78372328,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_BFG Entertainment,-0.56408765,0.56887893,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Paradox Interactive,0.56279174,1.75556676,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_infrequent_sklearn,-0.55596017,0.57352132,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_tinyBuild,0.55487813,1.74172872,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=VR Only,-0.5468343,0.57877915,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_THQ Nordic,0.5217423,1.68496079,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Valve Anti-Cheat enabled,0.51181717,1.66832006,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Alawar Casual,-0.49435538,0.60996397,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Multi-player,0.49143704,1.6346636,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_KOMODO,-0.48895075,0.61326953,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Forever Entertainment S. A.,0.47407496,1.6065274,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Xbox Game Studios,0.45505543,1.57626075,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_ESDigital Games,-0.45195886,0.63638035,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Plug In Digital,-0.45140313,0.6367341,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Web Publishing,0.4330568,1.5419638,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Electronic Arts,0.42675933,1.53228384,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Violent,-0.42526662,0.6535955,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Polish,0.42131824,1.52396919,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Early Access,-0.39240069,0.67543342,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_United Independent Entertainment,-0.36902581,0.69140756,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Sekai Project,-0.36668238,0.69302973,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Mouse Only Option,-0.35578179,0.70062548,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Strategy First,-0.35205739,0.70323976,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_8floor,-0.34973895,0.70487207,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Commentary available,0.34554747,1.41276316,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Casual,-0.34461296,0.70849452,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Family Sharing,-0.33720713,0.71376099,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Ziggurat,0.33436054,1.39704674,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Tracked Controller Support,-0.33335083,0.71651877,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_MangaGamer,-0.33045455,0.71859702,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Dutch,-0.32762704,0.72063174,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Shared/Split Screen,-0.32609123,0.72173934,negative,Predictive association conditional on other transformed features; not causal
+numeric__category_count,0.32274541,1.38091374,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=VR Supported,-0.30877515,0.73434587,negative,Predictive association conditional on other transformed features; not causal
+"bounded_categorical__developers_raw_KOEI TECMO GAMES CO., LTD.",0.3055843,1.35741791,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_BANDAI NAMCO Entertainment,0.30379639,1.35499314,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Portuguese - Portugal,-0.30302173,0.73858305,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Vietnamese,-0.29895206,0.74159496,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Simulation,0.28859507,1.33455122,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Traditional Chinese,0.28566729,1.33064967,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Cherry Kiss Games,-0.27851426,0.75690748,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Online PvP,0.2780237,1.32051749,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Traditional Chinese,0.27617373,1.31807684,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Greek,-0.2731773,0.76095786,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Includes level editor,-0.27044612,0.76303901,negative,Predictive association conditional on other transformed features; not causal
+"bounded_categorical__publishers_raw_KOEI TECMO GAMES CO., LTD.",0.26867829,1.3082342,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Cross-Platform Multiplayer,-0.262527,0.7691056,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Turkish,0.26193763,1.29944549,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Choice of Games,-0.26128416,0.77006207,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Choice of Games,-0.26128416,0.77006207,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Education,-0.26102012,0.77026542,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Hungarian,0.26043117,1.29748941,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Belarusian,-0.25656062,0.77370809,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Hede,-0.25432989,0.77543595,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Portuguese - Brazil,0.25379637,1.28890931,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Stats,-0.25182662,0.77737951,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Turkish,-0.22704263,0.79688681,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_HH-Games,-0.22515613,0.79839156,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Touch Only Option,-0.22384177,0.79944162,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=RPG,0.22181519,1.24834065,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=English,0.21805159,1.24365122,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Daedalic Entertainment,0.21775752,1.24328556,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=In-App Purchases,0.21773053,1.24325201,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Simplified Chinese,0.21714289,1.24252163,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Indie,-0.21601072,0.80572666,negative,Predictive association conditional on other transformed features; not causal
+numeric__release_year,-0.2058346,0.8139677,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Sports,-0.20573776,0.81404652,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Russian,0.20449426,1.22690441,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_KEMCO,-0.20339544,0.81595552,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Steam Leaderboards,-0.19829115,0.82013104,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Single-player,-0.19708055,0.82112449,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Czech,-0.19612053,0.82191317,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Sexual Content,-0.19543961,0.82247301,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Utilities,0.19211549,1.21181047,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Greek,0.19171871,1.21132973,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Remote Play Together,-0.19171376,0.82554314,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Pixel Games UK,0.18701061,1.20564007,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Swedish,-0.18382556,0.83208094,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Thai,-0.18309588,0.83268832,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Czech,0.18299452,1.20080783,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Remote Play on Phone,0.17961495,1.19675647,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Hungarian,-0.17743832,0.83741265,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Square Enix,-0.16695963,0.84623377,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=English,0.16659964,1.18128124,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Bangla,-0.16339702,0.84925395,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Arabic,0.15906735,1.1724169,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Korean,-0.15866634,0.85328102,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=German,0.15764918,1.1707554,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Korean,0.15687867,1.16985366,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Microids,0.15660481,1.16953333,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Creobit,0.15617809,1.16903437,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Blender Games,-0.14909607,0.86148635,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Blender Games,-0.14909607,0.86148635,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Strategy,0.14908464,1.16077124,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Italian,0.1473695,1.15878205,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Software Training,-0.14696451,0.86332462,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Afrikaans,0.14617229,1.15739558,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Steam Cloud,0.14592112,1.15710491,positive,Predictive association conditional on other transformed features; not causal
+numeric__required_age,0.14566584,1.15680957,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Individual Software,-0.14421886,0.86569826,negative,Predictive association conditional on other transformed features; not causal
+numeric__website_present,0.14326335,1.15403368,positive,Predictive association conditional on other transformed features; not causal
+numeric__mac,0.14082155,1.15121919,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_PLAYISM,0.13990593,1.1501656,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=French,0.13987426,1.15012917,positive,Predictive association conditional on other transformed features; not causal
+numeric__support_email_present,-0.1379064,0.87118023,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Romanian,0.13214895,1.1412783,positive,Predictive association conditional on other transformed features; not causal
+numeric__full_audio_language_count,0.1318392,1.14092485,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Arabic,-0.13178136,0.87653262,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Hindi,-0.13089619,0.87730884,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Design & Illustration,-0.12946579,0.87856464,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Dharker Studios,-0.12663592,0.88105438,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Dharker Studios,-0.12663592,0.88105438,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Aldorlea Games,-0.1265158,0.88116023,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Audio Production,-0.12608808,0.88153719,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Hosted Games,-0.11486322,0.89148808,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Hosted Games,-0.11486322,0.89148808,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Tero Lunkka,-0.11438494,0.89191456,negative,Predictive association conditional on other transformed features; not causal
+numeric__title_char_count,-0.11433008,0.89196348,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Danish,0.11203914,1.11855664,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Italian,0.1115029,1.11795698,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Romanian,-0.11067151,0.89523278,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Nudity,-0.11034454,0.89552554,negative,Predictive association conditional on other transformed features; not causal
+numeric__screenshot_count,0.10903045,1.11519631,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Ubisoft,0.10866704,1.11479111,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Vietnamese,-0.10771754,0.89788118,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Racing,-0.10733351,0.89822605,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Individual Software,-0.10634573,0.89911374,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Japanese,0.10621407,1.11205991,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Spanish - Spain,0.10601496,1.11183851,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Filipino,0.10339224,1.10892629,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_,0.10251733,1.1079565,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_DigiPen Institute of Technology,-0.10233198,0.90272981,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Indonesian,-0.10218192,0.90286528,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Remote Play on TV,0.10047211,1.1056928,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Spanish - Latin America,0.09943688,1.10454875,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Serbian,-0.09427144,0.91003571,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Game Development,0.09334894,1.09784475,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Action,0.09163641,1.09596627,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Basque,-0.09107493,0.9129493,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Online Co-op,0.09092214,1.09518373,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Danish,-0.09043183,0.91353661,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Massively Multiplayer,-0.09042173,0.91354583,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Camera Comfort,0.09026574,1.09446509,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Volens Nolens Games,0.08874622,1.09280328,positive,Predictive association conditional on other transformed features; not causal
+numeric__release_quarter,-0.08874164,0.91508196,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Malay,-0.08778269,0.9159599,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=German,0.08686968,1.09075453,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Thai,0.08677338,1.09064949,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Dnovel,-0.08452023,0.91895307,negative,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Video Production,0.08316049,1.08671621,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Captions available,-0.08256834,0.92074851,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Custom Volume Controls,0.08194906,1.08540052,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Dutch,-0.0816627,0.92158276,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Fulqrum Publishing,-0.0791013,0.92394632,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Adjustable Text Size,0.07844184,1.08160044,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Somer Games,-0.07736431,0.9255526,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Spanish - Spain,-0.0768371,0.9260407,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Portuguese - Brazil,-0.07622003,0.9266123,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Persian,0.07493852,1.07781789,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Persian,0.07466968,1.07752816,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Co-op,0.07248929,1.07518129,positive,Predictive association conditional on other transformed features; not causal
+numeric__notes_word_count,-0.07170039,0.93080974,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_IR Studio,0.06825801,1.07064151,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Japanese,-0.06819444,0.93407883,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Nacon,-0.06716329,0.9350425,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Partial Controller Support,0.06526312,1.06743986,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=HDR available,0.06475253,1.06689496,positive,Predictive association conditional on other transformed features; not causal
+numeric__notes_has_content_warning,0.06181595,1.06376654,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=MMO,0.06132662,1.06324614,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Bulgarian,-0.06085031,0.94096408,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Slovak,0.05956143,1.06137095,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Sokpop Collective,-0.05942073,0.94231023,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=French,-0.05742114,0.94419635,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_William at Oxford,-0.05679451,0.94478819,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Bangla,-0.05610294,0.9454418,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Color Alternatives,0.0559315,1.05752524,positive,Predictive association conditional on other transformed features; not causal
+numeric__publisher_present,0.05495029,1.05648809,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Steam Achievements,-0.05264285,0.94871879,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Hindi,-0.05249866,0.94885559,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Finnish,-0.05217789,0.94916,negative,Predictive association conditional on other transformed features; not causal
+numeric__release_month,0.05199371,1.05336912,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Ripknot Systems,-0.05064574,0.95061537,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Ripknot Systems,-0.05064574,0.95061537,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Save Anytime,-0.04979032,0.9514289,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_My Way Games,-0.04972042,0.9514954,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Blessing Company,-0.04966335,0.95154971,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Blessing Company,-0.04966335,0.95154971,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Finnish,-0.04959742,0.95161245,negative,Predictive association conditional on other transformed features; not causal
+numeric__title_has_digit,0.0495301,1.05077722,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Latvian,-0.04948566,0.95171881,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Elephant Games,-0.04929618,0.95189916,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Kagura Games,0.04911835,1.05034465,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Adventure,0.04905301,1.05027602,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_William at Oxford,-0.04725479,0.95384434,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=LAN PvP,0.04724491,1.04837874,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Shared/Split Screen PvP,0.04542322,1.04647066,positive,Predictive association conditional on other transformed features; not causal
+numeric__title_punctuation_count,0.04467034,1.04568308,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Hebrew,0.04434525,1.04534319,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Full controller support,-0.04433619,0.95663229,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Steam Turn Notifications,-0.04319001,0.95772939,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Eipix Entertainment,-0.04301823,0.95789392,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Surround Sound,0.04223999,1.0431448,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Norwegian,-0.0421463,0.95872951,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Norwegian,-0.04196034,0.95890781,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Estonian,0.04154961,1.04242488,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Simplified Chinese,-0.04123361,0.95960493,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Croatian,-0.03831423,0.96241048,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Ghost_RUS Games,-0.03824986,0.96247242,negative,Predictive association conditional on other transformed features; not causal
+numeric__title_word_count,0.03808858,1.03882325,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Catalan,0.03761584,1.03833227,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_AMAX Interactive,-0.03714037,0.96354087,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Nikita Ghost_RUS,-0.03649556,0.96416238,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=LAN Co-op,-0.03520342,0.96540902,negative,Predictive association conditional on other transformed features; not causal
+numeric__genre_count,-0.03497781,0.96562684,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Malay,-0.03477238,0.96582523,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Sokpop Collective,-0.03469499,0.96589998,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Laush Dmitriy Sergeevich,0.03462619,1.03523266,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Laush Studio,0.03412234,1.03471118,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Piece Of Voxel,-0.03349285,0.96706183,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Slitherine Ltd.,-0.03223106,0.96828283,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_EroticGamesClub,-0.03172448,0.96877346,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_EroticGamesClub,-0.03172448,0.96877346,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Ukrainian,-0.03148854,0.96900206,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_EGC Games,-0.03041012,0.97004762,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_EGC Games,-0.03041012,0.97004762,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Playable without Timed Input,-0.02966388,0.97077178,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Cyber Keks,-0.02943818,0.97099091,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Cyber Keks,-0.02943818,0.97099091,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Belarusian,-0.02867379,0.9717334,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_HandMade Games,0.02846438,1.02887337,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Indonesian,0.02712363,1.02749483,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Icelandic,0.02595214,1.02629182,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_RewindApp,0.02463085,1.02493669,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_RewindApp,0.02463085,1.02493669,positive,Predictive association conditional on other transformed features; not causal
+numeric__notes_char_count,0.02340976,1.02368592,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Spanish - Latin America,-0.02327886,0.97699,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Swedish,-0.02307955,0.97718475,negative,Predictive association conditional on other transformed features; not causal
+numeric__supported_language_count,0.02286184,1.02312517,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Conglomerate 5,0.02283284,1.0230955,positive,Predictive association conditional on other transformed features; not causal
+numeric__release_month_cos,-0.02254359,0.97770862,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Lithuanian,-0.0221455,0.97809791,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Ukrainian,0.02172998,1.0219678,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Urdu,-0.020532,0.97967735,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Slovenian,-0.01924823,0.98093584,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Uzbek,-0.01771953,0.98243653,negative,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Adjustable Difficulty,0.01596809,1.01609626,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Gore,-0.01565192,0.98446994,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Russian,-0.01507122,0.98504179,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Georgian,0.01462995,1.01473749,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Latvian,-0.01378671,0.9863079,negative,Predictive association conditional on other transformed features; not causal
+numeric__linux,-0.01256267,0.98751591,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Gujarati,-0.01204702,0.98802525,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Punjabi (Gurmukhi),-0.01204702,0.98802525,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Azerbaijani,0.01204552,1.01211835,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Subtitle Options,0.01145477,1.01152063,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Photo Editing,-0.01124588,0.98881712,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Zulu,-0.01062793,0.98942835,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Hebrew,0.01026387,1.01031672,positive,Predictive association conditional on other transformed features; not causal
+numeric__release_month_sin,-0.01006081,0.98998964,negative,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_Boogygames Studios,0.00990511,1.00995433,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__publishers_raw_Boogygames Studios,0.00990511,1.00995433,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Galician,0.00929246,1.00933577,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Slovak,-0.00612774,0.99389099,negative,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Catalan,0.00583856,1.00585564,positive,Predictive association conditional on other transformed features; not causal
+multi_value__supported_languages_raw=Estonian,0.00529751,1.00531157,positive,Predictive association conditional on other transformed features; not causal
+multi_value__genres_raw=Animation & Modeling,0.00468244,1.00469342,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Polish,0.00388365,1.0038912,positive,Predictive association conditional on other transformed features; not causal
+numeric__support_url_present,0.00274305,1.00274682,positive,Predictive association conditional on other transformed features; not causal
+bounded_categorical__developers_raw_,-0.00265863,0.9973449,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Serbian,0.00249105,1.00249415,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Croatian,0.00170904,1.0017105,positive,Predictive association conditional on other transformed features; not causal
+numeric__notes_present,0.00161086,1.00161215,positive,Predictive association conditional on other transformed features; not causal
+multi_value__categories_raw=Stereo Sound,-0.0015159,0.99848525,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Portuguese - Portugal,0.00097447,1.00097494,positive,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Georgian,-0.00088224,0.99911814,negative,Predictive association conditional on other transformed features; not causal
+multi_value__full_audio_languages_raw=Albanian,-0.00072169,0.99927857,negative,Predictive association conditional on other transformed features; not causal

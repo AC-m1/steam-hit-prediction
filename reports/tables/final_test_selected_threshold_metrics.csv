@@ -1,0 +1,3 @@
+threshold_role,observation_count,positive_count,prevalence,threshold,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,pr_auc,brier_score,true_negative,false_positive,false_negative,true_positive,ranking_fraction,selected_count,expected_selected_hits_at_10pct,precision_at_10pct,recall_at_10pct,lift_at_10pct
+default,18044,628,0.03480381,0.5,0.96591665,0.61626106,0.52249135,0.24044586,0.32933479,0.84866188,0.3261361,0.02905189,17278,138,477,151,0.1,1805,364.0,0.20166205,0.57961783,5.79425164
+validation_frozen,18044,628,0.03480381,0.25,0.95056528,0.70884705,0.34057971,0.44904459,0.38736264,0.84866188,0.3261361,0.02905189,16870,546,346,282,0.1,1805,364.0,0.20166205,0.57961783,5.79425164

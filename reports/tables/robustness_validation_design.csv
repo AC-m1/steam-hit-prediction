@@ -1,0 +1,3 @@
+validation_design,training_period,evaluation_period,secondary_status,training_count,training_positive_count,evaluation_year_min,evaluation_year_max,observation_count,positive_count,prevalence,roc_auc,pr_auc,brier_score,precision_at_10pct,recall_at_10pct,lift_at_10pct,pr_auc_skill
+temporal_2023,2010-2022,2023,Primary development validation design,60430,6911,2023,2023,13286,627,0.04719253,0.86152737,0.411723,0.03538122,0.28818661,0.6108453,6.10661444,0.38258566
+random_stratified_2010_2023,"Random 60,430 of 2010-2023","Random 13,286 of 2010-2023",Secondary diagnostic; mixes release eras,60430,6179,2010,2023,13286,1359,0.10228812,0.89658268,0.62408846,0.05851068,0.58013544,0.56732892,5.67158165,0.58125592

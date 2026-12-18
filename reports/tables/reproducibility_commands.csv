@@ -1,0 +1,10 @@
+phase,execution_order,purpose,command,boundary,validator
+2,1,Profile raw data,.\.venv\Scripts\python.exe -B scripts/inspect_data.py,Development evidence,.\.venv\Scripts\python.exe -B scripts/validate_phase2_outputs.py
+3,2,Freeze research design,.\.venv\Scripts\python.exe -B scripts/design_research.py,Pre-model design,.\.venv\Scripts\python.exe -B scripts/validate_phase3_outputs.py
+4,3,Prepare split caches,.\.venv\Scripts\python.exe -B scripts/prepare_data.py,Target absent from final features,.\.venv\Scripts\python.exe -B scripts/validate_phase4_outputs.py
+4,4,Fit core preprocessor audit,.\.venv\Scripts\python.exe -B scripts/fit_preprocessor.py,Training fit only,.\.venv\Scripts\python.exe -B scripts/validate_phase4_outputs.py
+5,5,Run development-only EDA,.\.venv\Scripts\python.exe -B scripts/run_eda.py,No 2024 outcomes,.\.venv\Scripts\python.exe -B scripts/validate_phase5_outputs.py
+6,6,Develop and select models,.\.venv\Scripts\python.exe -B scripts/train_models.py,No 2024 outcomes,.\.venv\Scripts\python.exe -B scripts/validate_phase6_outputs.py
+7,7,Evaluate locked final test,.\.venv\Scripts\python.exe -B scripts/evaluate_final_test.py,Explicit final-evaluation acknowledgment required,.\.venv\Scripts\python.exe -B scripts/validate_phase7_outputs.py
+8,8,Run secondary robustness,.\.venv\Scripts\python.exe -B scripts/run_robustness.py,Does not replace primary result,.\.venv\Scripts\python.exe -B scripts/validate_phase8_outputs.py
+9,9,Build reproducibility handoff,.\.venv\Scripts\python.exe -B scripts/build_reproducibility.py,No model changes,.\.venv\Scripts\python.exe -B scripts/validate_phase9_outputs.py

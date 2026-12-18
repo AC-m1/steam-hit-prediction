@@ -1,0 +1,2 @@
+selected_candidate_id,selected_family,primary_selection_metric,parsimony_margin,selection_reason,validation_pr_auc,selected_f1_threshold,training_count,validation_count,final_test_status
+hgb_leaf_31,hist_gradient_boosting,pr_auc,0.005,"Validation PR-AUC exceeds logistic by 0.058102, at least the predeclared 0.005 parsimony margin",0.411723,0.25,60430,13286,Untouched; not loaded in Phase 6

@@ -1,0 +1,25 @@
+item_type,item,expected,observed,status
+runtime,python,>=3.11,3.14.5,match
+runtime,implementation,CPython-compatible,CPython,recorded
+runtime,platform,cross-platform Python,Windows-11-10.0.26200-SP0,recorded
+configuration,random_state,42,42,match
+input,raw_csv_sha256,Locked in reports/final_test_evaluation_lock.json,b54fa551d186b6b969ce6eeac30925abc645f4e6397b22a24209f5fb03a2e6b6,recorded
+input,raw_csv_size_bytes,381345410,381345410,match
+input,requirements_sha256,exactly pinned package list,dd0470f3b325eb1c870f3c35f775e7271d50b5b18b3ca63561f043b47edf70ec,recorded
+package,cloudpickle,3.1.2,3.1.2,match
+package,contourpy,1.4.0,1.4.0,match
+package,cycler,0.12.1,0.12.1,match
+package,fonttools,4.66.0,4.66.0,match
+package,joblib,1.6.0,1.6.0,match
+package,kiwisolver,1.5.1,1.5.1,match
+package,matplotlib,3.11.2,3.11.2,match
+package,narwhals,2.26.0,2.26.0,match
+package,numpy,2.5.3,2.5.3,match
+package,packaging,26.3,26.3,match
+package,pillow,12.3.0,12.3.0,match
+package,pyparsing,3.3.3,3.3.3,match
+package,python-dateutil,2.9.0.post0,2.9.0.post0,match
+package,scikit-learn,1.9.1,1.9.1,match
+package,scipy,1.18.1,1.18.1,match
+package,six,1.17.0,1.17.0,match
+package,threadpoolctl,3.7.0,3.7.0,match

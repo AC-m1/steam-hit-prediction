@@ -1,0 +1,20 @@
+{
+  "created_at_utc": "2026-09-27T17:35:44.901188+00:00",
+  "frozen_input_sha256": {
+    "dummy_pipeline": "3463a1dc5a1f477c51609fbd56c4463fb53ff1cd8a69a3268369f8976fd494e8",
+    "final_test_features": "6aca41465ca84c9b567e5f49329207e5573b1cba1e02a7f7296db9187e29d2e0",
+    "hist_gradient_boosting_pipeline": "3855583eb2bb955e690ae7ff8160311a3d464e1b7e3cc62e7786a65501149c4c",
+    "logistic_pipeline": "e7008cb850cb2c2c41beba61bbbd1ccff850b75d9d50407ed0db8b2ef2015faa",
+    "model_selection": "665fc6217787d525569d7d3d4e0244160642d81bc912c529626340f8bdc247d8",
+    "raw_csv": "b54fa551d186b6b969ce6eeac30925abc645f4e6397b22a24209f5fb03a2e6b6",
+    "selected_model_pipeline": "3855583eb2bb955e690ae7ff8160311a3d464e1b7e3cc62e7786a65501149c4c"
+  },
+  "frozen_threshold": 0.25,
+  "post_unlock_rule": "Report all results; do not retune model, features, target, or threshold on 2024",
+  "primary_metric": "pr_auc",
+  "purpose": "One-time 2024 final temporal evaluation",
+  "selected_candidate_id": "hgb_leaf_31",
+  "selected_family": "hist_gradient_boosting",
+  "target_rule": "Estimated owners lower bound >= 100000",
+  "test_release_year": 2024
+}

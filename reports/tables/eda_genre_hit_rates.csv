@@ -1,0 +1,56 @@
+split,group,value,observation_count,hit_count,hit_rate,wilson_95_lower,wilson_95_upper
+train,group,360 Video,1,0,0.0,0.0,0.793451
+train,group,Accounting,20,2,0.1,0.027866,0.301034
+train,group,Action,25279,3283,0.129871,0.125783,0.134071
+train,group,Adventure,23823,2861,0.120094,0.116027,0.124283
+train,group,Animation & Modeling,308,28,0.090909,0.063646,0.128251
+train,group,Audio Production,158,13,0.082278,0.048713,0.135674
+train,group,Casual,25531,1795,0.070307,0.067235,0.073508
+train,group,Design & Illustration,386,36,0.093264,0.068128,0.126416
+train,group,Documentary,1,0,0.0,0.0,0.793451
+train,group,Early Access,5289,325,0.061448,0.055289,0.068244
+train,group,Education,325,17,0.052308,0.032912,0.082163
+train,group,Episodic,1,0,0.0,0.0,0.793451
+train,group,Free To Play,5056,1028,0.203323,0.192456,0.21464
+train,group,Game Development,174,19,0.109195,0.071028,0.164246
+train,group,Gore,254,14,0.055118,0.033113,0.090379
+train,group,Indie,43313,4270,0.098585,0.095813,0.101428
+train,group,Massively Multiplayer,1405,394,0.280427,0.257562,0.30449
+train,group,Movie,2,1,0.5,0.094531,0.905469
+train,group,Nudity,92,3,0.032609,0.011151,0.091534
+train,group,Photo Editing,104,12,0.115385,0.06725,0.19092
+train,group,Racing,2169,241,0.111111,0.098567,0.125031
+train,group,RPG,10412,1654,0.158855,0.15196,0.166002
+train,group,Sexual Content,88,2,0.022727,0.006255,0.079125
+train,group,Short,1,0,0.0,0.0,0.793451
+train,group,Simulation,11839,1524,0.128727,0.122815,0.13488
+train,group,Software Training,158,11,0.06962,0.039316,0.120355
+train,group,Sports,2768,268,0.096821,0.086357,0.108402
+train,group,Strategy,11534,1715,0.148691,0.142315,0.155301
+train,group,Tutorial,1,0,0.0,0.0,0.793451
+train,group,Utilities,638,61,0.095611,0.075154,0.120909
+train,group,Video Production,219,23,0.105023,0.071007,0.152656
+train,group,Violent,408,14,0.034314,0.020548,0.056767
+train,group,Web Publishing,85,21,0.247059,0.167646,0.348346
+validation,group,Action,5504,336,0.061047,0.055022,0.067683
+validation,group,Adventure,5488,301,0.054847,0.049129,0.061188
+validation,group,Animation & Modeling,54,1,0.018519,0.003276,0.097714
+validation,group,Audio Production,15,0,0.0,0.0,0.203883
+validation,group,Casual,5993,164,0.027365,0.023528,0.031808
+validation,group,Design & Illustration,69,1,0.014493,0.002563,0.077631
+validation,group,Early Access,1324,61,0.046073,0.036034,0.058738
+validation,group,Education,38,0,0.0,0.0,0.09181
+validation,group,Free To Play,1263,36,0.028504,0.020659,0.039208
+validation,group,Game Development,50,0,0.0,0.0,0.071348
+validation,group,Indie,8977,394,0.04389,0.039844,0.048326
+validation,group,Massively Multiplayer,300,19,0.063333,0.040917,0.096791
+validation,group,Photo Editing,27,0,0.0,0.0,0.124555
+validation,group,Racing,511,18,0.035225,0.022396,0.05499
+validation,group,RPG,2631,186,0.070696,0.061515,0.081128
+validation,group,Simulation,2870,157,0.054704,0.046964,0.063634
+validation,group,Software Training,16,0,0.0,0.0,0.193608
+validation,group,Sports,575,23,0.04,0.0268,0.059306
+validation,group,Strategy,2607,159,0.06099,0.052433,0.070838
+validation,group,Utilities,97,2,0.020619,0.005673,0.072088
+validation,group,Video Production,39,0,0.0,0.0,0.089667
+validation,group,Web Publishing,7,0,0.0,0.0,0.35433

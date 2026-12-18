@@ -1,0 +1,5 @@
+figure,purpose,scope,dpi
+robustness_target_thresholds.png,Alternative ownership target comparison,Secondary Phase 8 robustness; does not replace locked primary result,300
+robustness_alternative_outcomes.png,Alternative success outcome comparison,Secondary Phase 8 robustness; does not replace locked primary result,300
+robustness_population_subsets.png,Population and training-window sensitivity,Secondary Phase 8 robustness; does not replace locked primary result,300
+robustness_validation_design.png,Temporal versus random validation diagnostic,Secondary Phase 8 robustness; does not replace locked primary result,300

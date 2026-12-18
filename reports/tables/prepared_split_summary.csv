@@ -1,0 +1,4 @@
+split,row_count,target_column_present,hit_count,hit_rate,prepared_file
+train,60430,yes,6911,0.114364,data/processed/train_prepared.csv
+validation,13286,yes,627,0.047193,data/processed/validation_prepared.csv
+final_test,18044,no,,,data/processed/final_test_features.csv

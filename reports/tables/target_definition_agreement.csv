@@ -1,0 +1,17 @@
+split,primary_definition,alternative_definition,both_positive,primary_only,alternative_only,both_negative,overall_agreement,positive_jaccard
+train,owner_lower_ge_100k,owner_lower_ge_20k,6911,0,12576,40943,0.791891,0.354647
+train,owner_lower_ge_100k,owner_lower_ge_50k,6911,0,4055,49464,0.932898,0.630221
+train,owner_lower_ge_100k,owner_lower_ge_200k,4248,2663,0,53519,0.955932,0.614672
+train,owner_lower_ge_100k,owner_midpoint_train_q90_ge,6911,0,0,53519,1.0,1.0
+train,owner_lower_ge_100k,owner_midpoint_train_q90_gt,4248,2663,0,53519,0.955932,0.614672
+train,owner_lower_ge_100k,review_volume_train_q90,4906,2005,1138,52381,0.947989,0.609517
+train,owner_lower_ge_100k,peak_ccu_train_q90,4035,2876,2171,51348,0.916482,0.444285
+train,owner_lower_ge_100k,revenue_proxy_train_q90,4191,2720,1978,51541,0.922257,0.471482
+validation,owner_lower_ge_100k,owner_lower_ge_20k,627,0,1644,11015,0.876261,0.27609
+validation,owner_lower_ge_100k,owner_lower_ge_50k,627,0,522,12137,0.960711,0.545692
+validation,owner_lower_ge_100k,owner_lower_ge_200k,328,299,0,12659,0.977495,0.523126
+validation,owner_lower_ge_100k,owner_midpoint_train_q90_ge,627,0,0,12659,1.0,1.0
+validation,owner_lower_ge_100k,owner_midpoint_train_q90_gt,328,299,0,12659,0.977495,0.523126
+validation,owner_lower_ge_100k,review_volume_train_q90,479,148,193,12466,0.974334,0.584146
+validation,owner_lower_ge_100k,peak_ccu_train_q90,473,154,655,12004,0.939109,0.368955
+validation,owner_lower_ge_100k,revenue_proxy_train_q90,505,122,419,12240,0.95928,0.482792

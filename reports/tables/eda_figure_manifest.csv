@@ -1,0 +1,6 @@
+figure,research_question,source_table,scope,dpi
+release_volume_hit_rate.png,How do market volume and fixed-threshold hit prevalence change over time?,eda_release_year.csv,Training and 2023 validation only; no 2024 outcomes,300
+genre_hit_rates.png,Do high-volume genre labels show different hit rates and temporal stability?,eda_genre_hit_rates.csv,Training and 2023 validation only; no 2024 outcomes,300
+release_month_hit_rates.png,Is release-month seasonality large relative to temporal shift?,eda_release_month.csv,Training and 2023 validation only; no 2024 outcomes,300
+numeric_feature_associations.png,Which selected release-time metadata quantities differ between hits and non-hits?,eda_numeric_associations.csv,Training and 2023 validation only; no 2024 outcomes,300
+scope_platform_hit_rates.png,How do explicit F2P scope and supported platforms relate to hit prevalence?,eda_free_to_play.csv; eda_platform_support.csv,Training and 2023 validation only; no 2024 outcomes,300

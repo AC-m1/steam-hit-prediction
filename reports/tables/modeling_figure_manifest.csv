@@ -1,0 +1,4 @@
+figure,purpose,scope,dpi
+validation_precision_recall.png,Compare precision-recall ranking performance and prevalence baseline,2023 validation only; no 2024 outcomes,300
+validation_roc.png,Compare discrimination across model families,2023 validation only; no 2024 outcomes,300
+validation_calibration.png,Assess agreement between predicted probabilities and observed validation rates,2023 validation only; no 2024 outcomes,300

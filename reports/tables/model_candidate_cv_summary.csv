@@ -1,0 +1,6 @@
+candidate_id,family,configuration,fold_count,mean_pr_auc,std_pr_auc,mean_roc_auc,mean_brier_score,mean_lift_at_10pct,total_model_fit_seconds
+hgb_leaf_31,hist_gradient_boosting,learning_rate=0.05; max_iter=160; max_leaf_nodes=31; min_samples_leaf=30; l2=1,4,0.47304193,0.05311621,0.85487752,0.05035449,5.54131486,11.3773
+hgb_leaf_15,hist_gradient_boosting,learning_rate=0.08; max_iter=120; max_leaf_nodes=15; min_samples_leaf=30; l2=1,4,0.46802783,0.05661596,0.8530452,0.05053454,5.53292602,5.7816
+logistic_c_0_1,logistic,C=0.1; solver=liblinear; class_weight=None,4,0.4431134,0.06543464,0.83631374,0.05313763,5.25561967,1.063
+logistic_c_1,logistic,C=1.0; solver=liblinear; class_weight=None,4,0.44093427,0.0668332,0.83591562,0.05281546,5.25112766,1.4942
+dummy_prior,dummy,strategy=prior,4,0.07290359,0.01511151,0.5,0.07431473,1.0,0.0041

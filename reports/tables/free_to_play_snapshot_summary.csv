@@ -1,0 +1,8 @@
+metric,count,pct,notes
+current_price_zero,17891,0.156702,Current snapshot price equals zero; not necessarily permanent free-to-play status
+free_to_play_genre,12100,0.10598,Genres contains the explicit Free To Play label
+both_price_zero_and_free_to_play_genre,11971,0.104851,Agreement between current zero price and genre label
+price_zero_without_free_to_play_genre,5920,0.051852,Could include temporary promotions or products not labeled Free To Play
+free_to_play_genre_with_nonzero_price,129,0.00113,Potential labeling or snapshot inconsistency requiring review
+price_zero_with_100_percent_discount,4,3.5e-05,Current zero price coincides with a full discount
+any_nonzero_discount,40608,0.355674,Confirms the price/discount fields are time-varying snapshot values

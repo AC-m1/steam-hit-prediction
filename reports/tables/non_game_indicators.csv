@@ -1,0 +1,9 @@
+indicator,matching_rows,matching_pct,interpretation
+any_listed_indicator,2712,0.023754,Union of overlapping text-based indicators; not a confirmed non-game count
+name_soundtrack_or_ost,4,3.5e-05,Screening signal only; inspect records before exclusion
+name_demo,0,0.0,Screening signal only; inspect records before exclusion
+name_playtest,0,0.0,Screening signal only; inspect records before exclusion
+name_dedicated_server,14,0.000123,Screening signal only; inspect records before exclusion
+name_explicit_dlc,4,3.5e-05,Screening signal only; inspect records before exclusion
+name_artbook,2,1.8e-05,Screening signal only; inspect records before exclusion
+software_or_tool_genre,2689,0.023552,Screening signal only; inspect records before exclusion

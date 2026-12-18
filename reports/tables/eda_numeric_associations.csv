@@ -1,0 +1,19 @@
+split,feature,display_label,comparison_scale,non_hit_count,hit_count,non_hit_raw_mean,hit_raw_mean,standardized_mean_difference_hit_minus_non_hit
+train,title_word_count,Title words,log1p,53519,6911,2.903268,3.013167,0.073554
+train,about_word_count,Description words,log1p,53519,6911,201.757712,264.10751,0.389585
+train,supported_language_count,Supported languages,log1p,53519,6911,4.098956,7.149038,0.748097
+train,full_audio_language_count,Full-audio languages,log1p,53519,6911,1.668398,2.436406,0.424353
+train,category_count,Category count,log1p,53519,6911,4.189858,6.636232,0.783757
+train,genre_count,Genre count,log1p,53519,6911,2.843981,2.841123,-0.014482
+train,screenshot_count,Screenshot count,log1p,53519,6911,8.69863,11.070033,0.488631
+train,required_age,Required age,raw,53519,6911,0.115566,1.173926,0.549623
+train,website_present,Website present,raw,53519,6911,0.490461,0.748372,0.523336
+validation,title_word_count,Title words,log1p,12659,627,2.890434,3.007974,0.073182
+validation,about_word_count,Description words,log1p,12659,627,216.213445,300.564593,0.479392
+validation,supported_language_count,Supported languages,log1p,12659,627,6.35224,8.934609,0.776807
+validation,full_audio_language_count,Full-audio languages,log1p,12659,627,2.744056,2.307815,0.355114
+validation,category_count,Category count,log1p,12659,627,3.905759,7.057416,1.038839
+validation,genre_count,Genre count,log1p,12659,627,2.890987,2.963317,0.072927
+validation,screenshot_count,Screenshot count,log1p,12659,627,8.683703,11.275917,0.607936
+validation,required_age,Required age,raw,12659,627,0.071807,1.373206,0.893895
+validation,website_present,Website present,raw,12659,627,0.359902,0.614035,0.529077

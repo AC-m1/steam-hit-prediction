@@ -1,0 +1,112 @@
+split,group,value,observation_count,hit_count,hit_rate,wilson_95_lower,wilson_95_upper
+train,group,Adjustable Difficulty,475,207,0.435789,0.391888,0.480721
+train,group,Adjustable Text Size,156,87,0.557692,0.479298,0.633313
+train,group,Camera Comfort,567,207,0.365079,0.326482,0.405493
+train,group,Captions available,1131,280,0.247569,0.223298,0.273548
+train,group,Chat Speech-to-text,5,5,1.0,0.565518,1.0
+train,group,Chat Text-to-speech,9,1,0.111111,0.019891,0.435
+train,group,Co-op,5732,1379,0.240579,0.22969,0.251816
+train,group,Color Alternatives,314,131,0.417197,0.36398,0.472417
+train,group,Commentary available,220,64,0.290909,0.234891,0.354104
+train,group,Cross-Platform Multiplayer,1783,520,0.291643,0.271012,0.31317
+train,group,Custom Volume Controls,854,318,0.372365,0.340581,0.405293
+train,group,Family Sharing,50997,5530,0.108438,0.105769,0.111166
+train,group,Full controller support,12937,2382,0.184123,0.177538,0.190895
+train,group,HDR available,73,47,0.643836,0.529335,0.743955
+train,group,In-App Purchases,1465,558,0.380887,0.356363,0.406035
+train,group,Includes level editor,1666,441,0.264706,0.24408,0.286414
+train,group,Includes Source SDK,33,15,0.454545,0.298429,0.620141
+train,group,Keyboard Only Option,399,94,0.235589,0.196594,0.279627
+train,group,LAN Co-op,424,115,0.271226,0.231103,0.315458
+train,group,LAN PvP,506,114,0.225296,0.191043,0.263689
+train,group,MMO,734,280,0.381471,0.347034,0.417143
+train,group,Mods,1,1,1.0,0.206549,1.0
+train,group,Mouse Only Option,480,120,0.25,0.213351,0.290619
+train,group,Multi-player,11429,2462,0.215417,0.207976,0.223049
+train,group,Narrated Game Menus,38,10,0.263158,0.149716,0.420088
+train,group,Online Co-op,3019,898,0.297449,0.281409,0.314005
+train,group,Online PvP,5033,1184,0.235247,0.223734,0.247165
+train,group,Partial Controller Support,8429,1226,0.14545,0.138085,0.153138
+train,group,Playable without Timed Input,887,280,0.315671,0.285934,0.346997
+train,group,PvP,7306,1334,0.18259,0.173899,0.191614
+train,group,Remote Play on Phone,740,435,0.587838,0.552008,0.62276
+train,group,Remote Play on Tablet,882,569,0.645125,0.61298,0.67601
+train,group,Remote Play on TV,1997,848,0.424637,0.403123,0.44644
+train,group,Remote Play Together,5043,802,0.159032,0.149199,0.169385
+train,group,Save Anytime,514,187,0.363813,0.323375,0.406272
+train,group,Shared/Split Screen,4584,677,0.147688,0.137712,0.158253
+train,group,Shared/Split Screen Co-op,2620,388,0.148092,0.135006,0.162207
+train,group,Shared/Split Screen PvP,3337,418,0.125262,0.11446,0.136926
+train,group,Single-player,56790,6313,0.111164,0.108605,0.113776
+train,group,Stats,3001,547,0.182273,0.168869,0.196489
+train,group,Steam Achievements,29511,4819,0.163295,0.159122,0.167556
+train,group,Steam Cloud,15307,3361,0.219573,0.213086,0.2262
+train,group,Steam Leaderboards,5805,993,0.171059,0.161591,0.180963
+train,group,Steam Timeline,20,8,0.4,0.218807,0.613418
+train,group,Steam Trading Cards,9701,3475,0.35821,0.348727,0.367806
+train,group,Steam Turn Notifications,78,23,0.294872,0.205242,0.403758
+train,group,Steam Workshop,1690,648,0.383432,0.36054,0.406853
+train,group,SteamVR Collectibles,37,19,0.513514,0.358949,0.665536
+train,group,Stereo Sound,605,225,0.371901,0.33431,0.411108
+train,group,Subtitle Options,134,65,0.485075,0.402057,0.568924
+train,group,Surround Sound,182,119,0.653846,0.582193,0.719139
+train,group,Touch Only Option,157,42,0.267516,0.204433,0.341704
+train,group,Tracked Controller Support,4760,203,0.042647,0.037266,0.048766
+train,group,Valve Anti-Cheat enabled,76,67,0.881579,0.790008,0.936432
+train,group,VR Only,4322,146,0.033781,0.028795,0.039594
+train,group,VR Support,221,65,0.294118,0.237974,0.357296
+train,group,VR Supported,858,103,0.120047,0.099975,0.143505
+validation,group,Adjustable Difficulty,169,49,0.289941,0.226805,0.362414
+validation,group,Adjustable Text Size,73,25,0.342466,0.243949,0.456734
+validation,group,Camera Comfort,206,48,0.23301,0.18049,0.295304
+validation,group,Captions available,114,21,0.184211,0.12376,0.265249
+validation,group,Chat Speech-to-text,6,5,0.833333,0.436497,0.969947
+validation,group,Chat Text-to-speech,7,4,0.571429,0.250458,0.84178
+validation,group,Co-op,1302,162,0.124424,0.107593,0.143465
+validation,group,Color Alternatives,108,32,0.296296,0.218378,0.388208
+validation,group,Commentary available,19,0,0.0,0.0,0.168179
+validation,group,Cross-Platform Multiplayer,366,64,0.174863,0.139381,0.2171
+validation,group,Custom Volume Controls,328,68,0.207317,0.166957,0.254453
+validation,group,Family Sharing,10956,552,0.050383,0.046443,0.054639
+validation,group,Full controller support,2909,303,0.10416,0.093576,0.115787
+validation,group,HDR available,41,20,0.487805,0.342544,0.635155
+validation,group,In-App Purchases,372,56,0.150538,0.117781,0.190438
+validation,group,Includes level editor,263,30,0.114068,0.08108,0.158169
+validation,group,Includes Source SDK,6,1,0.166667,0.030053,0.563503
+validation,group,Keyboard Only Option,136,23,0.169118,0.115417,0.240997
+validation,group,LAN Co-op,145,12,0.082759,0.047974,0.139081
+validation,group,LAN PvP,149,7,0.04698,0.022941,0.093791
+validation,group,MMO,169,10,0.059172,0.032455,0.105483
+validation,group,Mouse Only Option,182,19,0.104396,0.067857,0.157289
+validation,group,Multi-player,2206,212,0.096102,0.084495,0.109112
+validation,group,Narrated Game Menus,26,8,0.307692,0.165013,0.499883
+validation,group,Online Co-op,908,138,0.151982,0.130101,0.176796
+validation,group,Online PvP,1046,108,0.10325,0.086239,0.123166
+validation,group,Partial Controller Support,1585,113,0.071293,0.059635,0.085025
+validation,group,Playable without Timed Input,320,46,0.14375,0.109532,0.18642
+validation,group,PvP,1434,116,0.080893,0.067874,0.096151
+validation,group,Remote Play on Phone,56,7,0.125,0.061891,0.236255
+validation,group,Remote Play on Tablet,58,8,0.137931,0.071585,0.249259
+validation,group,Remote Play on TV,149,24,0.161074,0.110695,0.228489
+validation,group,Remote Play Together,775,55,0.070968,0.054927,0.091241
+validation,group,Save Anytime,186,41,0.22043,0.166849,0.285326
+validation,group,Shared/Split Screen,793,54,0.068096,0.052564,0.087792
+validation,group,Shared/Split Screen Co-op,459,44,0.095861,0.072185,0.126244
+validation,group,Shared/Split Screen PvP,510,25,0.04902,0.033421,0.071361
+validation,group,Single-player,12602,588,0.046659,0.043113,0.050482
+validation,group,Stats,411,35,0.085158,0.061867,0.116132
+validation,group,Steam Achievements,5956,470,0.078912,0.072333,0.086033
+validation,group,Steam Cloud,3319,384,0.115697,0.105257,0.127027
+validation,group,Steam Leaderboards,853,51,0.059789,0.045765,0.07776
+validation,group,Steam Timeline,16,2,0.125,0.034977,0.360228
+validation,group,Steam Trading Cards,548,179,0.326642,0.288701,0.366997
+validation,group,Steam Turn Notifications,3,0,0.0,0.0,0.561497
+validation,group,Steam Workshop,254,50,0.19685,0.152624,0.25011
+validation,group,Stereo Sound,230,56,0.243478,0.192523,0.302862
+validation,group,Subtitle Options,54,20,0.37037,0.254234,0.503725
+validation,group,Surround Sound,69,35,0.507246,0.392053,0.621676
+validation,group,Touch Only Option,64,6,0.09375,0.043678,0.189829
+validation,group,Tracked Controller Support,332,15,0.045181,0.027568,0.073198
+validation,group,VR Only,491,10,0.020367,0.0111,0.03708
+validation,group,VR Support,4,0,0.0,0.0,0.489891
+validation,group,VR Supported,110,9,0.081818,0.043641,0.148218

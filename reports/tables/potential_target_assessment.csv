@@ -1,0 +1,8 @@
+measure,source_columns,business_interpretation,strengths,limitations,recommended_role
+Estimated owners,Estimated owners,Reach/adoption proxy,Broadly available and directly related to market reach,Coarse ranges; snapshot estimate; 0-0 bin; not exact sales,Primary target candidate for Phase 3 comparison
+Total user reviews,Positive + Negative,Observed audience engagement/reception volume,Exact count in the snapshot; more granular than owner ranges,Reviews are not purchases; propensity to review varies,Alternative target and sensitivity analysis
+Peak CCU,Peak CCU,Peak concurrent audience size,Captures concentrated player attention,Strongly age/event dependent; peak timing is unspecified,Alternative popularity target
+Recommendations,Recommendations,Observed recommendation volume,Related to audience response,Many zeros; definition/source timing requires confirmation,Secondary descriptive outcome
+Estimated gross revenue proxy,Price x ownership-range midpoint,Very rough commercial scale proxy,Combines reach with a monetary field,"Current price is not launch or realized price; ignores discounts, regional pricing, refunds, taxes, platform share, keys, and range uncertainty",Sensitivity analysis only; never label actual revenue
+Lifetime playtime,Average/Median playtime forever,Observed player engagement,Adds an engagement dimension,"Post-release, age-dependent, highly skewed, and not commercial success",Descriptive outcome only
+Metacritic/User score,Metacritic score; User score,Critical/user acclaim,Can distinguish acclaim from scale,Extremely sparse/zero-coded and not equivalent to a market hit,Descriptive outcome; not the primary hit target

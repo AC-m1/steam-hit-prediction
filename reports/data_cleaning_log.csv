@@ -1,0 +1,5 @@
+step,action,rows_before,rows_removed,rows_after,reason
+0,Raw parsed rows,114172,0,114172,Phase 2 schema-validated source; raw file unchanged
+1,Exclude release year before 2010,114172,635,113537,Frozen Phase 3 analysis-period boundary
+2,Exclude release year after 2024,113537,21764,91773,2025-2026 outcomes are immature; 2026 is partial
+3,Exclude title containing Dedicated Server,91773,13,91760,Frozen narrow product-scope rule for clear infrastructure

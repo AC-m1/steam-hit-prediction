@@ -1,0 +1,11 @@
+split,sensitivity_id,observation_count,primary_target_hits,primary_target_rate,purpose
+train,primary_population,60430,6911,0.114364,Primary eligible population
+train,exclude_owner_zero_zero,58267,6911,0.118609,Treat the 0-0 ownership range as unknown and omit it
+train,exclude_all_possible_non_game_flags,58846,6749,0.114689,Conservative robustness filter; expected to include false positives
+train,release_year_2015_or_later,57638,5540,0.096117,Reduce historical Steam-market regime differences
+train,exclude_explicit_free_to_play_genre,55374,5883,0.106241,"Paid-oriented robustness subset using genre, not current price"
+validation,primary_population,13286,627,0.047193,Primary eligible population
+validation,exclude_owner_zero_zero,11658,627,0.053783,Treat the 0-0 ownership range as unknown and omit it
+validation,exclude_all_possible_non_game_flags,12947,616,0.047579,Conservative robustness filter; expected to include false positives
+validation,release_year_2015_or_later,13286,627,0.047193,Reduce historical Steam-market regime differences
+validation,exclude_explicit_free_to_play_genre,12023,591,0.049156,"Paid-oriented robustness subset using genre, not current price"

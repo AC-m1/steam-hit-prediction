@@ -1,0 +1,4 @@
+preprocessor,split,action,input_rows,raw_model_input_columns,output_feature_count,nonzero_values,matrix_density,target_loaded
+core,train,fit_transform,60430,35,295,2054701,0.11525878,yes
+core,validation,transform_only,13286,35,295,467243,0.1192138,yes
+core,final_test,transform_only_features_no_target,18044,35,295,642763,0.12075247,no

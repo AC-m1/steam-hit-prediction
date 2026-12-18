@@ -1,0 +1,15 @@
+metric,value,notes
+file_name,steam_cleaned_2026.csv,Raw source remains unchanged
+file_size_bytes,381345410,On-disk size
+file_size_mib,363.679,On-disk size
+encoding,UTF-8 with optional BOM,Opened as utf-8-sig
+delimiter,",",RFC-style quoted CSV parsing
+row_count,114172,Data rows excluding header
+valid_shape_row_count,114172,Rows with 38 parsed fields
+column_count,38,Validated against expected schema
+unique_app_id_count,114172,Exact
+unique_name_count,113157,Exact
+release_date_min,1997-06-30,Parsed observed minimum
+release_date_max,2026-01-05,Parsed observed maximum
+profile_peak_python_memory_mib,56.562,tracemalloc peak for streaming profiler; not a pandas DataFrame estimate
+profile_run_date,2026-09-27,Used for future-date check

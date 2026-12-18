@@ -1,0 +1,5 @@
+split,group,value,observation_count,hit_count,hit_rate,wilson_95_lower,wilson_95_upper
+train,group,Explicit Free To Play genre,5056,1028,0.203323,0.192456,0.21464
+train,group,Other genres,55374,5883,0.106241,0.103702,0.108835
+validation,group,Explicit Free To Play genre,1263,36,0.028504,0.020659,0.039208
+validation,group,Other genres,12023,591,0.049156,0.045433,0.053166

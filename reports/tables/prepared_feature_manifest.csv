@@ -1,0 +1,41 @@
+prepared_column,role,source,transformation,model_input
+app_id,metadata,AppID,Retained for identity/audit only; excluded from X,no
+release_date,metadata,Release date,Retained for identity/audit only; excluded from X,no
+split,metadata,derived from Release date,Retained for identity/audit only; excluded from X,no
+title_char_count,numeric predictor,title,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+title_word_count,numeric predictor,title,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+title_punctuation_count,numeric predictor,title,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+title_has_digit,numeric predictor,title,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+release_year,numeric predictor,release date,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+release_month,numeric predictor,release date,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+release_quarter,numeric predictor,release date,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+release_month_sin,numeric predictor,release date,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+release_month_cos,numeric predictor,release date,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+required_age,numeric predictor,required age,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+about_char_count,numeric predictor,description,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+about_word_count,numeric predictor,description,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+supported_language_count,numeric predictor,language lists,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+full_audio_language_count,numeric predictor,language lists,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+website_present,numeric predictor,contact metadata,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+support_url_present,numeric predictor,contact metadata,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+support_email_present,numeric predictor,contact metadata,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+windows,numeric predictor,platform flags,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+mac,numeric predictor,platform flags,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+linux,numeric predictor,platform flags,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+notes_present,numeric predictor,notes,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+notes_char_count,numeric predictor,notes,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+notes_word_count,numeric predictor,notes,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+notes_has_content_warning,numeric predictor,notes,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+developer_present,numeric predictor,developer/publisher,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+publisher_present,numeric predictor,developer/publisher,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+category_count,numeric predictor,store classifications,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+genre_count,numeric predictor,store classifications,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+screenshot_count,numeric predictor,screenshots,Deterministic release-time derivation; median impute and scale in training pipeline,yes
+developers_raw,bounded categorical predictor,Developers,Training-fitted rare grouping and bounded one-hot encoding,yes
+publishers_raw,bounded categorical predictor,Publishers,Training-fitted rare grouping and bounded one-hot encoding,yes
+supported_languages_raw,multi-value predictor,supported languages,Parsed list; training-fitted top-value multi-hot encoding,yes
+full_audio_languages_raw,multi-value predictor,full audio languages,Parsed list; training-fitted top-value multi-hot encoding,yes
+categories_raw,multi-value predictor,categories,Parsed list; training-fitted top-value multi-hot encoding,yes
+genres_raw,multi-value predictor,genres,Parsed list; training-fitted top-value multi-hot encoding,yes
+about_text,optional text predictor,About the game,Training-fitted bounded TF-IDF augmentation; disabled in core preprocessor,optional
+target_hit,target,Estimated owners lower bound,1 when lower bound >= 100000; absent from final-test cache,no

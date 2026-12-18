@@ -1,0 +1,334 @@
+column,rank,value,row_occurrence_count,row_occurrence_pct
+Categories,1,Single-player,107774,0.943962
+Categories,2,Family Sharing,95778,0.838892
+Categories,3,Steam Achievements,55634,0.487282
+Categories,4,Steam Cloud,30287,0.265275
+Categories,5,Full controller support,25346,0.221998
+Categories,6,Multi-player,20187,0.176812
+Categories,7,Partial Controller Support,13650,0.119556
+Categories,8,PvP,12539,0.109826
+Categories,9,Steam Trading Cards,11325,0.099192
+Categories,10,Co-op,10954,0.095943
+Categories,11,Steam Leaderboards,9212,0.080685
+Categories,12,Online PvP,8870,0.07769
+Categories,13,Remote Play Together,7742,0.06781
+Categories,14,Shared/Split Screen,7409,0.064893
+Categories,15,Online Co-op,6738,0.059016
+Categories,16,Custom Volume Controls,6509,0.05701
+Categories,17,Playable without Timed Input,6448,0.056476
+Categories,18,VR Only,5602,0.049066
+Categories,19,Tracked Controller Support,5597,0.049023
+Categories,20,Shared/Split Screen PvP,5096,0.044634
+Categories,21,Stats,5087,0.044556
+Categories,22,Shared/Split Screen Co-op,4287,0.037549
+Categories,23,Stereo Sound,3947,0.034571
+Categories,24,Save Anytime,3650,0.031969
+Categories,25,Mouse Only Option,3194,0.027975
+Categories,26,Cross-Platform Multiplayer,3000,0.026276
+Categories,27,In-App Purchases,2965,0.02597
+Categories,28,Camera Comfort,2820,0.0247
+Categories,29,Steam Workshop,2718,0.023806
+Categories,30,Includes level editor,2571,0.022519
+Categories,31,Remote Play on TV,2559,0.022414
+Categories,32,Adjustable Difficulty,2517,0.022046
+Categories,33,Keyboard Only Option,2361,0.020679
+Categories,34,Captions available,1574,0.013786
+Categories,35,Color Alternatives,1523,0.01334
+Categories,36,MMO,1331,0.011658
+Categories,37,VR Supported,1144,0.01002
+Categories,38,Remote Play on Tablet,1073,0.009398
+Categories,39,LAN PvP,1049,0.009188
+Categories,40,LAN Co-op,1021,0.008943
+Categories,41,Surround Sound,1018,0.008916
+Categories,42,Remote Play on Phone,922,0.008076
+Categories,43,Touch Only Option,880,0.007708
+Categories,44,Adjustable Text Size,774,0.006779
+Categories,45,Subtitle Options,742,0.006499
+Categories,46,HDR available,386,0.003381
+Categories,47,Commentary available,292,0.002558
+Categories,48,VR Support,232,0.002032
+Categories,49,Narrated Game Menus,226,0.001979
+Categories,50,Steam Timeline,103,0.000902
+Developers,1,EroticGamesClub,231,0.002023
+Developers,2,Choice of Games,179,0.001568
+Developers,3,Boogygames Studios,157,0.001375
+Developers,4,Laush Dmitriy Sergeevich,150,0.001314
+Developers,5,Creobit,137,0.0012
+Developers,6,Bully Revenge Studios,135,0.001182
+Developers,7,Gamesforgames,123,0.001077
+Developers,8,Hosted Games,118,0.001034
+Developers,9,Cyber Keks,117,0.001025
+Developers,10,"KOEI TECMO GAMES CO., LTD.",113,0.00099
+Developers,11,Sokpop Collective,101,0.000885
+Developers,12,Do Games Limited,99,0.000867
+Developers,13,Archor Wright,95,0.000832
+Developers,14,King Kong,93,0.000815
+Developers,15,Blender Games,93,0.000815
+Developers,16,Elephant Games,87,0.000762
+Developers,17,Follow the fun,84,0.000736
+Developers,18,Cute Hannah's Games,82,0.000718
+Developers,19,EpiXR Games UG,77,0.000674
+Developers,20,Blessing Company,76,0.000666
+Developers,21,IR Studio,73,0.000639
+Developers,22,Hede,73,0.000639
+Developers,23,Dnovel,72,0.000631
+Developers,24,SAT-BOX,72,0.000631
+Developers,25,Somer Games,70,0.000613
+Developers,26,RewindApp,70,0.000613
+Developers,27,magnussoft,63,0.000552
+Developers,28,Miel,63,0.000552
+Developers,29,Anamik Majumdar,63,0.000552
+Developers,30,Ripknot Systems,62,0.000543
+Developers,31,LTZinc,61,0.000534
+Developers,32,NaipSoft,61,0.000534
+Developers,33,AMAX Interactive,60,0.000526
+Developers,34,Dharker Studios,60,0.000526
+Developers,35,"Kairosoft Co.,Ltd",60,0.000526
+Developers,36,"CyberStep, Inc.,Rideon Works Co. Ltd,",58,0.000508
+Developers,37,Individual Software,58,0.000508
+Developers,38,Square Enix,56,0.00049
+Developers,39,William at Oxford,55,0.000482
+Developers,40,EGC Games,54,0.000473
+Developers,41,owlyboi,54,0.000473
+Developers,42,Eipix Entertainment,54,0.000473
+Developers,43,Nikita Ghost_RUS,53,0.000464
+Developers,44,Hard Shark Games,52,0.000455
+Developers,45,Winged Cloud,52,0.000455
+Developers,46,"Tero Lunkka,Valkeala Software",52,0.000455
+Developers,47,Snkl Studio,50,0.000438
+Developers,48,Lovely Games,50,0.000438
+Developers,49,橙光游戏,48,0.00042
+Developers,50,Kotovodk Studio,48,0.00042
+Full audio languages,1,English,44497,0.389737
+Full audio languages,2,Simplified Chinese,8200,0.071821
+Full audio languages,3,Japanese,7260,0.063588
+Full audio languages,4,Russian,6648,0.058228
+Full audio languages,5,German,6008,0.052622
+Full audio languages,6,French,5680,0.04975
+Full audio languages,7,Spanish - Spain,5605,0.049093
+Full audio languages,8,Traditional Chinese,4883,0.042769
+Full audio languages,9,Korean,4328,0.037908
+Full audio languages,10,Portuguese - Brazil,4164,0.036471
+Full audio languages,11,Italian,3923,0.03436
+Full audio languages,12,Turkish,3295,0.02886
+Full audio languages,13,Spanish - Latin America,3277,0.028702
+Full audio languages,14,Polish,3135,0.027459
+Full audio languages,15,Portuguese - Portugal,2853,0.024989
+Full audio languages,16,Ukrainian,2468,0.021617
+Full audio languages,17,Dutch,2219,0.019436
+Full audio languages,18,Swedish,2087,0.018279
+Full audio languages,19,Czech,2064,0.018078
+Full audio languages,20,Arabic,1994,0.017465
+Full audio languages,21,Vietnamese,1938,0.016974
+Full audio languages,22,Hungarian,1885,0.01651
+Full audio languages,23,Thai,1883,0.016493
+Full audio languages,24,Danish,1835,0.016072
+Full audio languages,25,Norwegian,1826,0.015993
+Full audio languages,26,Finnish,1822,0.015958
+Full audio languages,27,Greek,1780,0.015591
+Full audio languages,28,Romanian,1773,0.015529
+Full audio languages,29,Bulgarian,1711,0.014986
+Full audio languages,30,Indonesian,1462,0.012805
+Full audio languages,31,Hindi,1256,0.011001
+Full audio languages,32,Malay,1230,0.010773
+Full audio languages,33,Catalan,1220,0.010686
+Full audio languages,34,Slovak,1193,0.010449
+Full audio languages,35,Zulu,1190,0.010423
+Full audio languages,36,Persian,1176,0.0103
+Full audio languages,37,Serbian,1174,0.010283
+Full audio languages,38,Hebrew,1167,0.010221
+Full audio languages,39,Croatian,1166,0.010213
+Full audio languages,40,Estonian,1160,0.01016
+Full audio languages,41,Icelandic,1157,0.010134
+Full audio languages,42,Latvian,1156,0.010125
+Full audio languages,43,Bangla,1151,0.010081
+Full audio languages,44,Filipino,1148,0.010055
+Full audio languages,45,Georgian,1148,0.010055
+Full audio languages,46,Slovenian,1147,0.010046
+Full audio languages,47,Azerbaijani,1146,0.010037
+Full audio languages,48,Kazakh,1145,0.010029
+Full audio languages,49,Lithuanian,1145,0.010029
+Full audio languages,50,Urdu,1143,0.010011
+Genres,1,Indie,80521,0.70526
+Genres,2,Casual,50158,0.43932
+Genres,3,Action,46084,0.403637
+Genres,4,Adventure,45048,0.394563
+Genres,5,Simulation,24066,0.210787
+Genres,6,Strategy,22360,0.195845
+Genres,7,RPG,20939,0.183399
+Genres,8,Free To Play,12100,0.10598
+Genres,9,Early Access,11069,0.09695
+Genres,10,Sports,4867,0.042629
+Genres,11,Racing,4072,0.035665
+Genres,12,Massively Multiplayer,2513,0.022011
+Genres,13,Utilities,1070,0.009372
+Genres,14,Design & Illustration,580,0.00508
+Genres,15,Animation & Modeling,476,0.004169
+Genres,16,Education,455,0.003985
+Genres,17,Violent,409,0.003582
+Genres,18,Video Production,337,0.002952
+Genres,19,Game Development,319,0.002794
+Genres,20,Gore,254,0.002225
+Genres,21,Audio Production,225,0.001971
+Genres,22,Software Training,216,0.001892
+Genres,23,Photo Editing,180,0.001577
+Genres,24,Web Publishing,112,0.000981
+Genres,25,Nudity,93,0.000815
+Genres,26,Sexual Content,88,0.000771
+Genres,27,Accounting,29,0.000254
+Genres,28,Movie,2,1.8e-05
+Genres,29,Documentary,1,9e-06
+Genres,30,Episodic,1,9e-06
+Genres,31,Short,1,9e-06
+Genres,32,Tutorial,1,9e-06
+Genres,33,360 Video,1,9e-06
+Publishers,1,BFG Entertainment,554,0.004852
+Publishers,2,8floor,268,0.002347
+Publishers,3,EroticGamesClub,231,0.002023
+Publishers,4,Strategy First,204,0.001787
+Publishers,5,Conglomerate 5,197,0.001725
+Publishers,6,Kagura Games,190,0.001664
+Publishers,7,Hede,184,0.001612
+Publishers,8,HH-Games,184,0.001612
+Publishers,9,Choice of Games,179,0.001568
+Publishers,10,Laush Studio,172,0.001506
+Publishers,11,Sekai Project,166,0.001454
+Publishers,12,Boogygames Studios,157,0.001375
+Publishers,13,Square Enix,146,0.001279
+Publishers,14,THQ Nordic,145,0.00127
+Publishers,15,DigiPen Institute of Technology,145,0.00127
+Publishers,16,Ubisoft,145,0.00127
+Publishers,17,My Way Games,144,0.001261
+Publishers,18,Bully Revenge Studios,135,0.001182
+Publishers,19,Devolver Digital,131,0.001147
+Publishers,20,Alawar Casual,131,0.001147
+Publishers,21,Ziggurat,125,0.001095
+Publishers,22,Gamesforgames,125,0.001095
+Publishers,23,SA Industry,123,0.001077
+Publishers,24,Fulqrum Publishing,122,0.001069
+Publishers,25,SEGA,121,0.00106
+Publishers,26,Electronic Arts,119,0.001042
+Publishers,27,Hosted Games,118,0.001034
+Publishers,28,Microids,118,0.001034
+Publishers,29,Cyber Keks,117,0.001025
+Publishers,30,indie.io,115,0.001007
+Publishers,31,PLAYISM,114,0.000998
+Publishers,32,Plug In Digital,112,0.000981
+Publishers,33,Sokpop Collective,110,0.000963
+Publishers,34,"KOEI TECMO GAMES CO., LTD.",109,0.000955
+Publishers,35,Pixel Games UK,109,0.000955
+Publishers,36,Piece Of Voxel,108,0.000946
+Publishers,37,Nacon,105,0.00092
+Publishers,38,KOMODO,100,0.000876
+Publishers,39,Do Games Limited,99,0.000867
+Publishers,40,King Kong Gaming,93,0.000815
+Publishers,41,Blender Games,93,0.000815
+Publishers,42,Daedalic Entertainment,91,0.000797
+Publishers,43,tinyBuild,91,0.000797
+Publishers,44,Archor Games,90,0.000788
+Publishers,45,Shiravune,88,0.000771
+Publishers,46,Cherry Kiss Games,87,0.000762
+Publishers,47,KEMCO,84,0.000736
+Publishers,48,Hentai works,84,0.000736
+Publishers,49,Cute Hannah's Games,82,0.000718
+Publishers,50,IR Studio,81,0.000709
+Supported languages,1,English,108904,0.953859
+Supported languages,2,Simplified Chinese,33536,0.293732
+Supported languages,3,German,29619,0.259424
+Supported languages,4,French,29425,0.257725
+Supported languages,5,Japanese,29087,0.254765
+Supported languages,6,Spanish - Spain,27500,0.240865
+Supported languages,7,Russian,27453,0.240453
+Supported languages,8,Italian,20432,0.178958
+Supported languages,9,Korean,19409,0.169998
+Supported languages,10,Portuguese - Brazil,17687,0.154915
+Supported languages,11,Traditional Chinese,17597,0.154127
+Supported languages,12,Polish,13372,0.117122
+Supported languages,13,Portuguese - Portugal,11036,0.096661
+Supported languages,14,Turkish,10972,0.096101
+Supported languages,15,Spanish - Latin America,9683,0.084811
+Supported languages,16,Dutch,8011,0.070166
+Supported languages,17,Ukrainian,7238,0.063396
+Supported languages,18,Czech,6606,0.05786
+Supported languages,19,Swedish,6201,0.054313
+Supported languages,20,Thai,6029,0.052806
+Supported languages,21,Hungarian,5723,0.050126
+Supported languages,22,Arabic,5682,0.049767
+Supported languages,23,Danish,5526,0.048401
+Supported languages,24,Finnish,5414,0.04742
+Supported languages,25,Norwegian,5414,0.04742
+Supported languages,26,Vietnamese,5118,0.044827
+Supported languages,27,Romanian,5051,0.04424
+Supported languages,28,Greek,4979,0.04361
+Supported languages,29,Bulgarian,4685,0.041035
+Supported languages,30,Indonesian,4002,0.035052
+Supported languages,31,Hindi,2437,0.021345
+Supported languages,32,Catalan,2315,0.020276
+Supported languages,33,Malay,2193,0.019208
+Supported languages,34,Slovak,2192,0.019199
+Supported languages,35,Hebrew,2121,0.018577
+Supported languages,36,Serbian,2112,0.018498
+Supported languages,37,Croatian,2106,0.018446
+Supported languages,38,Lithuanian,2074,0.018166
+Supported languages,39,Filipino,2073,0.018157
+Supported languages,40,Persian,2069,0.018122
+Supported languages,41,Belarusian,2065,0.018087
+Supported languages,42,Latvian,2062,0.01806
+Supported languages,43,Basque,2059,0.018034
+Supported languages,44,Estonian,2053,0.017982
+Supported languages,45,Slovenian,2035,0.017824
+Supported languages,46,Icelandic,2030,0.01778
+Supported languages,47,Afrikaans,2028,0.017763
+Supported languages,48,Galician,2024,0.017728
+Supported languages,49,Bangla,2017,0.017666
+Supported languages,50,Georgian,2009,0.017596
+Tags,1,Singleplayer,50245,0.440082
+Tags,2,Indie,48487,0.424684
+Tags,3,Action,36698,0.321427
+Tags,4,Casual,36520,0.319868
+Tags,5,Adventure,35113,0.307545
+Tags,6,2D,26773,0.234497
+Tags,7,3D,17980,0.157482
+Tags,8,Simulation,17850,0.156343
+Tags,9,Strategy,17811,0.156001
+Tags,10,Puzzle,16332,0.143047
+Tags,11,Atmospheric,16222,0.142084
+Tags,12,RPG,15711,0.137608
+Tags,13,Colorful,14254,0.124847
+Tags,14,Pixel Graphics,13860,0.121396
+Tags,15,Story Rich,13294,0.116438
+Tags,16,Exploration,13208,0.115685
+Tags,17,Cute,12673,0.110999
+Tags,18,First-Person,12253,0.107321
+Tags,19,Arcade,11489,0.100629
+Tags,20,Fantasy,11483,0.100576
+Tags,21,Early Access,10219,0.089505
+Tags,22,Multiplayer,10082,0.088305
+Tags,23,Funny,9849,0.086265
+Tags,24,Horror,9657,0.084583
+Tags,25,Action-Adventure,9573,0.083847
+Tags,26,Retro,9254,0.081053
+Tags,27,Shooter,9156,0.080195
+Tags,28,Relaxing,9113,0.079818
+Tags,29,Family Friendly,8896,0.077918
+Tags,30,Platformer,8789,0.07698
+Tags,31,Sci-fi,8431,0.073845
+Tags,32,Anime,8146,0.071348
+Tags,33,Combat,7619,0.066733
+Tags,34,Female Protagonist,7551,0.066137
+Tags,35,Controller,7525,0.065909
+Tags,36,Top-Down,7484,0.06555
+Tags,37,Stylized,7203,0.063089
+Tags,38,Third Person,7127,0.062423
+Tags,39,Survival,6503,0.056958
+Tags,40,2D Platformer,6433,0.056345
+Tags,41,Difficult,6340,0.05553
+Tags,42,Mystery,6219,0.05447
+Tags,43,Linear,6192,0.054234
+Tags,44,Cartoony,6128,0.053673
+Tags,45,Psychological Horror,6091,0.053349
+Tags,46,Dark,6031,0.052824
+Tags,47,Realistic,6029,0.052806
+Tags,48,Comedy,5965,0.052246
+Tags,49,Open World,5947,0.052088
+Tags,50,Visual Novel,5812,0.050906

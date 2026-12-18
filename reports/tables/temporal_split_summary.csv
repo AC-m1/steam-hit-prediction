@@ -1,0 +1,4 @@
+split,start_date,end_date,observation_count,primary_target_hits,primary_target_rate,target_status
+train,2010-01-08,2022-12-31,60430,6911,0.114364,Available for research design/model selection
+validation,2023-01-01,2023-12-31,13286,627,0.047193,Available for research design/model selection
+final_test,2024-01-01,2024-12-31,18044,,,Withheld until final evaluation

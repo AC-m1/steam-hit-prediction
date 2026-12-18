@@ -1,0 +1,3 @@
+check,affected_rows,handling
+full_audio_languages_fallback,1032,Flagged comma fallback inherited from Phase 2 parser; no row removed
+supported_languages_fallback,1451,Flagged comma fallback inherited from Phase 2 parser; no row removed

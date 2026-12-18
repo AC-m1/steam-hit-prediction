@@ -1,0 +1,5 @@
+fold,training_start_year,training_end_year,validation_year,training_count,validation_count,purpose
+1,2010,2018,2019,22750,7228,Expanding-window tuning inside the training period
+2,2010,2019,2020,29978,8732,Expanding-window tuning inside the training period
+3,2010,2020,2021,38710,10376,Expanding-window tuning inside the training period
+4,2010,2021,2022,49086,11344,Expanding-window tuning inside the training period

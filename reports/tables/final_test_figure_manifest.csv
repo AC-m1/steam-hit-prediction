@@ -1,0 +1,7 @@
+figure,purpose,scope,dpi
+final_test_precision_recall.png,Primary ranking comparison,Frozen models on untouched 2024 final test,300
+final_test_roc.png,Discrimination comparison,Frozen models on untouched 2024 final test,300
+final_test_calibration.png,Probability calibration,Frozen models on untouched 2024 final test,300
+final_test_lift.png,Business cumulative gains and lift,Frozen models on untouched 2024 final test,300
+final_test_confusion_matrix.png,Frozen 0.25 threshold outcomes,Frozen models on untouched 2024 final test,300
+final_test_permutation_importance.png,Post-evaluation model-agnostic interpretation,Frozen models on untouched 2024 final test,300

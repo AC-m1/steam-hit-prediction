@@ -1,0 +1,16 @@
+check,count,pct,status,interpretation
+malformed_csv_rows,0,0.0,pass,Rows whose field count differs from the 38-column header
+exact_duplicate_rows,0,0.0,pass,Exact duplicate records based on a 128-bit row digest
+duplicate_app_id_rows,0,0.0,pass,Repeated nonblank Steam AppID values
+duplicate_name_rows,1015,0.00889,review,Repeated titles can be legitimate editions and are not removed automatically
+invalid_release_dates,0,0.0,pass,"Values not parsed with %b %d, %Y"
+release_dates_before_steam_launch,14,0.000123,review,May represent original release dates or back-catalog titles; do not delete automatically
+future_release_dates_relative_to_profile_run,0,0.0,pass,Potential unreleased/upcoming products relative to the run date
+invalid_ownership_ranges,0,0.0,pass,Ownership values that do not parse as lower-upper integer ranges
+ownership_lower_greater_than_upper,0,0.0,pass,Parsed ownership intervals with inconsistent bounds
+ownership_zero_to_zero,13409,0.117446,review,Special range requires interpretation before target construction
+negative_numeric_values,0,,pass,Sum of negative values across fields expected to be nonnegative
+price_above_200,7,6.1e-05,review,Potential bundles/software/outliers; values remain untouched
+dlc_count_above_100,35,0.000307,review,Extreme current DLC counts may identify unusual products or mature franchises
+malformed_supported_languages_syntax,1935,0.016948,review,literal_eval failed; comma fallback was used and examples were retained in categorical_cardinality.csv
+malformed_full_audio_languages_syntax,1120,0.00981,review,literal_eval failed; comma fallback was used and examples were retained in categorical_cardinality.csv

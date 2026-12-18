@@ -1,0 +1,39 @@
+source_column,phase3_decision,planned_features_or_use,reason,fit_rule
+AppID,identifier only,Join/deduplication key,Never enter model input,Not fitted as a predictor
+Name,include derived,"Title length, word count, punctuation/digit indicators",Known at release; raw title identity excluded,Fit/select on training folds only
+Release date,include derived,"Year, month, quarter, cyclical month",Known at release and required for temporal split,Fit/select on training folds only
+Estimated owners,target only,Lower/upper bounds and primary hit label,Post-release success outcome,Not fitted as a predictor
+Peak CCU,alternative target only,Alternative success label,Post-release popularity outcome,Not fitted as a predictor
+Required age,include,Numeric age requirement with validation,Plausibly known at release,Fit/select on training folds only
+Price,exclude from prediction,EDA and commercial-proxy sensitivity only,Current price is not launch price,Not fitted as a predictor
+Discount,exclude,None,Time-varying current promotion,Not fitted as a predictor
+DLC count,exclude,None,Accumulates after release and may proxy success,Not fitted as a predictor
+About the game,include derived; optional text augmentation,Length/word count in core; training-fitted bounded TF-IDF as validation-tested augmentation,Usually available at release but editable in snapshot,Fit/select on training folds only
+Supported languages,include derived,Count and training-selected common-language indicators,Usually available at release; snapshot limitation documented,Fit/select on training folds only
+Full audio languages,include derived,Count and training-selected common-language indicators,Usually available at release; snapshot limitation documented,Fit/select on training folds only
+Reviews,exclude,None,Post-release editorial quotes/accolades,Not fitted as a predictor
+Header image,exclude,None,Raw URL is an identifier; image modeling outside scope,Not fitted as a predictor
+Website,include derived,Presence indicator,Plausibly known at release; raw URL excluded,Fit/select on training folds only
+Support url,include derived,Presence indicator,Plausibly known at release; raw URL excluded,Fit/select on training folds only
+Support email,include derived,Presence indicator,Plausibly known at release; raw address excluded,Fit/select on training folds only
+Windows,include,Boolean flag,Platform support is plausibly release-time metadata,Fit/select on training folds only
+Mac,include,Boolean flag,Platform support is plausibly release-time metadata,Fit/select on training folds only
+Linux,include,Boolean flag,Platform support is plausibly release-time metadata,Fit/select on training folds only
+Metacritic score,exclude,None,Post-release critical outcome,Not fitted as a predictor
+Metacritic url,exclude,None,Post-release review-coverage indicator,Not fitted as a predictor
+User score,exclude,None,Post-release reception outcome,Not fitted as a predictor
+Positive,alternative target only,Total review volume,Post-release outcome,Not fitted as a predictor
+Negative,alternative target only,Total review volume,Post-release outcome,Not fitted as a predictor
+Achievements,exclude,None,Snapshot count can change after release,Not fitted as a predictor
+Recommendations,descriptive outcome only,None,Post-release outcome,Not fitted as a predictor
+Notes,include derived,"Presence, length, and content-warning indicators",Often present at release but editable in snapshot,Fit/select on training folds only
+Average playtime forever,exclude,None,Post-release engagement outcome,Not fitted as a predictor
+Average playtime two weeks,exclude,None,Current engagement leakage,Not fitted as a predictor
+Median playtime forever,exclude,None,Post-release engagement outcome,Not fitted as a predictor
+Median playtime two weeks,exclude,None,Current engagement leakage,Not fitted as a predictor
+Developers,include bounded categorical,Training-fitted rare grouping/top categories on raw combinations,Known at release; comma parsing remains ambiguous,Fit/select on training folds only
+Publishers,include bounded categorical,Training-fitted rare grouping/top categories on raw combinations,Known at release; comma parsing remains ambiguous,Fit/select on training folds only
+Categories,include multi-hot,Training-selected common category indicators and count,Plausible release metadata; snapshot limitation documented,Fit/select on training folds only
+Genres,include multi-hot,"Training-selected common genre indicators and count, including Free To Play",Plausible release metadata; snapshot limitation documented,Fit/select on training folds only
+Tags,exclude,None,Community/store tags can accumulate after release,Not fitted as a predictor
+Screenshots,include derived,Screenshot count only,Usually present at release; raw URLs excluded and snapshot limitation documented,Fit/select on training folds only
